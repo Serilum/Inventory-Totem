@@ -1,7 +1,7 @@
 package com.serilum.inventorytotem;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.inventorytotem.forge.events.ForgeTotemEvent;
 import com.serilum.inventorytotem.util.Reference;
 import net.minecraftforge.eventbus.api.bus.BusGroup;

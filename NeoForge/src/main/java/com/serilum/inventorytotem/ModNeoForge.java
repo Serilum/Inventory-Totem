@@ -1,7 +1,7 @@
 package com.serilum.inventorytotem;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.inventorytotem.neoforge.events.NeoForgeTotemEvent;
 import com.serilum.inventorytotem.util.Reference;
 import net.neoforged.neoforge.common.NeoForge;

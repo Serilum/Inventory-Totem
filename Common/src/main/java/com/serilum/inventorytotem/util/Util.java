@@ -1,6 +1,6 @@
 package com.serilum.inventorytotem.util;
 
-import com.natamus.collective.functions.ItemFunctions;
+import com.serilum.collective.functions.ItemFunctions;
 import com.serilum.inventorytotem.data.Variables;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.world.entity.player.Inventory;
